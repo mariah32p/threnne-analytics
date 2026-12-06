@@ -1,57 +1,62 @@
 rank,raw_shelf,book_count
-1,autumn,29
-2,adult romance,24
-3,dark fantasy,16
-4,academia,7
+1,autumn,25
+2,dark fantasy,24
+3,adult romance,20
+4,academia,16
 5,manga,6
-6,manhwa,4
-7,stalker,3
-8,graphic novels comics,3
-9,yearning,3
-10,speculative fiction,2
-11,kidnapping,2
-12,historical mystery,2
-13,gothic horror,2
-14,horses,2
-15,christian historical fiction,2
-16,family saga,2
-17,secret society,2
-18,italy,2
-19,unrequited love,1
-20,nature,1
-21,tarot,1
-22,spanish literature,1
-23,love story,1
-24,technology,1
-25,christian suspense,1
-26,dual timeline,1
-27,young adult science fiction,1
-28,sisters,1
-29,fan fiction,1
-30,relationships,1
-31,booktok,1
-32,artificial intelligence,1
-33,dystopian romance,1
-34,webcomic,1
-35,slice of life,1
-36,judaism,1
-37,sexuality,1
-38,bande dessinée,1
-39,apocalyptic,1
-40,horror thriller,1
-41,spain,1
-42,morocco,1
-43,world war i,1
-44,novel in verse,1
-45,fairies,1
-46,southern gothic,1
-47,epic fantasy,1
-48,amish,1
-49,language,1
-50,chosen one,1
-51,middle east,1
-52,police romance,1
-53,bangladesh,1
-54,indian literature,1
-55,psychological thriller,1
-56,fantasy of manners,1
+6,graphic novels comics,4
+7,manhwa,4
+8,indian literature,3
+9,stalker,3
+10,yearning,3
+11,dystopian romance,3
+12,fairies,3
+13,booktok,2
+14,speculative fiction,2
+15,italy,2
+16,dual timeline,2
+17,kidnapping,2
+18,historical mystery,2
+19,horses,2
+20,sexuality,2
+21,christian suspense,2
+22,secret society,2
+23,nature,1
+24,tarot,1
+25,spanish literature,1
+26,love story,1
+27,technology,1
+28,touch her and die,1
+29,young adult science fiction,1
+30,sisters,1
+31,fan fiction,1
+32,gothic horror,1
+33,cinderella,1
+34,childhood friends to lovers,1
+35,artificial intelligence,1
+36,folklore,1
+37,webcomic,1
+38,slice of life,1
+39,arthurian,1
+40,judaism,1
+41,bande dessinée,1
+42,apocalyptic,1
+43,horror thriller,1
+44,spain,1
+45,morocco,1
+46,world war i,1
+47,christian historical fiction,1
+48,epic fantasy,1
+49,slow burn romance,1
+50,amish,1
+51,figure skating,1
+52,language,1
+53,chosen one,1
+54,middle east,1
+55,indigenous,1
+56,classics,1
+57,christmas romance,1
+58,fantasy of manners,1
+59,police romance,1
+60,cozy romance,1
+61,bangladesh,1
