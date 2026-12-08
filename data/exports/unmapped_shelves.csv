@@ -1,62 +1,42 @@
 rank,raw_shelf,book_count
-1,autumn,25
-2,dark fantasy,24
-3,adult romance,20
-4,academia,16
-5,manga,6
-6,graphic novels comics,4
+1,autumn,31
+2,adult romance,25
+3,dark fantasy,24
+4,academia,11
+5,manga,5
+6,italy,4
 7,manhwa,4
-8,indian literature,3
-9,stalker,3
-10,yearning,3
-11,dystopian romance,3
-12,fairies,3
-13,booktok,2
-14,speculative fiction,2
-15,italy,2
-16,dual timeline,2
-17,kidnapping,2
-18,historical mystery,2
-19,horses,2
-20,sexuality,2
-21,christian suspense,2
-22,secret society,2
-23,nature,1
-24,tarot,1
-25,spanish literature,1
-26,love story,1
-27,technology,1
-28,touch her and die,1
-29,young adult science fiction,1
-30,sisters,1
-31,fan fiction,1
-32,gothic horror,1
-33,cinderella,1
-34,childhood friends to lovers,1
-35,artificial intelligence,1
-36,folklore,1
-37,webcomic,1
-38,slice of life,1
-39,arthurian,1
-40,judaism,1
-41,bande dessinée,1
-42,apocalyptic,1
-43,horror thriller,1
-44,spain,1
-45,morocco,1
-46,world war i,1
-47,christian historical fiction,1
-48,epic fantasy,1
-49,slow burn romance,1
-50,amish,1
-51,figure skating,1
-52,language,1
-53,chosen one,1
-54,middle east,1
-55,indigenous,1
-56,classics,1
-57,christmas romance,1
-58,fantasy of manners,1
-59,police romance,1
-60,cozy romance,1
-61,bangladesh,1
+8,yearning,4
+9,graphic novels comics,3
+10,stalker,3
+11,epic fantasy,3
+12,secret society,3
+13,dual timeline,2
+14,historical mystery,2
+15,indian literature,2
+16,webcomic,2
+17,dystopian romance,2
+18,dark romantasy,2
+19,booktok,1
+20,spanish literature,1
+21,love story,1
+22,technology,1
+23,young adult science fiction,1
+24,fan fiction,1
+25,cinderella,1
+26,slice of life,1
+27,arthurian,1
+28,graphic novels manga,1
+29,fake marriage,1
+30,sexuality,1
+31,christian historical fiction,1
+32,southern gothic,1
+33,fantasy of manners,1
+34,police romance,1
+35,kidnapping,1
+36,indigenous,1
+37,christian suspense,1
+38,family saga,1
+39,speculative fiction,1
+40,psychological thriller,1
+41,fairies,1
