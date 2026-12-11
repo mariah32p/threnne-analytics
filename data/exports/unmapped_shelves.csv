@@ -1,62 +1,73 @@
 rank,raw_shelf,book_count
-1,autumn,40
-2,dark fantasy,25
-3,adult romance,22
-4,academia,18
-5,manga,10
-6,manhwa,7
-7,italy,6
-8,dystopian romance,4
-9,christian suspense,4
+1,autumn,39
+2,dark fantasy,27
+3,adult romance,27
+4,academia,17
+5,manga,12
+6,italy,8
+7,manhwa,7
+8,booktok,4
+9,dystopian romance,4
 10,stalker,4
-11,historical mystery,3
-12,webcomic,3
-13,indian literature,3
-14,indigenous,3
-15,yearning,3
-16,christian historical fiction,3
-17,booktok,2
-18,summer romance,2
-19,dual timeline,2
-20,gothic horror,2
-21,novel in verse,2
-22,horses,2
-23,arthurian,2
-24,sexuality,2
-25,graphic novels comics,2
-26,epic fantasy,2
-27,spain,2
-28,police romance,2
-29,secret society,2
-30,unrequited love,1
-31,ya horror,1
-32,rus,1
-33,hispanic,1
-34,comics manga,1
-35,shojo,1
-36,speculative fiction,1
-37,childhood friends to lovers,1
-38,social justice,1
-39,greece,1
-40,relationships,1
-41,artificial intelligence,1
-42,folklore,1
-43,baseball romance,1
-44,christian fantasy,1
-45,judaism,1
-46,bande dessinée,1
-47,apocalyptic,1
-48,spanish literature,1
-49,horror thriller,1
-50,morocco,1
-51,world war i,1
-52,graphic novels manga,1
-53,fake marriage,1
-54,southern gothic,1
-55,middle east,1
-56,cozy romance,1
-57,classics,1
-58,christmas romance,1
-59,family saga,1
-60,fairies,1
-61,fantasy of manners,1
+11,historical mystery,4
+12,webcomic,4
+13,indian literature,4
+14,christian suspense,3
+15,graphic novels comics,3
+16,indigenous,3
+17,yearning,3
+18,christian historical fiction,3
+19,epic fantasy,3
+20,secret society,3
+21,young adult science fiction,2
+22,shojo,2
+23,sisters,2
+24,dark romantasy,2
+25,spanish literature,2
+26,summer romance,2
+27,speculative fiction,2
+28,dual timeline,2
+29,novel in verse,2
+30,horses,2
+31,arthurian,2
+32,sexuality,2
+33,spain,2
+34,fairies,2
+35,family saga,2
+36,21st century,1
+37,theatre,1
+38,love inspired,1
+39,unrequited love,1
+40,ya horror,1
+41,rus,1
+42,hispanic,1
+43,nature,1
+44,tarot,1
+45,comics manga,1
+46,touch her and die,1
+47,gothic horror,1
+48,cinderella,1
+49,childhood friends to lovers,1
+50,social justice,1
+51,greece,1
+52,relationships,1
+53,artificial intelligence,1
+54,folklore,1
+55,slice of life,1
+56,baseball romance,1
+57,christian fantasy,1
+58,judaism,1
+59,bande dessinée,1
+60,apocalyptic,1
+61,horror thriller,1
+62,morocco,1
+63,world war i,1
+64,southern gothic,1
+65,slow burn romance,1
+66,chosen one,1
+67,middle east,1
+68,bangladesh,1
+69,classics,1
+70,christmas romance,1
+71,psychological thriller,1
+72,fantasy of manners,1
