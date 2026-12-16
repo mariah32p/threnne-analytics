@@ -1,81 +1,70 @@
 rank,raw_shelf,book_count
-1,autumn,50
-2,adult romance,29
-3,dark fantasy,25
-4,academia,19
-5,manga,11
-6,manhwa,7
-7,italy,6
-8,dystopian romance,5
-9,stalker,5
-10,epic fantasy,5
-11,booktok,4
-12,webcomic,4
-13,graphic novels comics,4
-14,christian suspense,3
-15,speculative fiction,3
-16,indian literature,3
+1,autumn,44
+2,dark fantasy,26
+3,adult romance,25
+4,academia,17
+5,manga,9
+6,stalker,5
+7,manhwa,5
+8,italy,5
+9,dystopian romance,4
+10,indian literature,4
+11,epic fantasy,4
+12,christian suspense,3
+13,historical mystery,3
+14,webcomic,3
+15,indigenous,3
+16,graphic novels comics,3
 17,yearning,3
-18,secret society,3
-19,young adult science fiction,2
-20,shojo,2
-21,sisters,2
-22,spanish literature,2
-23,historical mystery,2
-24,dual timeline,2
-25,kidnapping,2
-26,gothic horror,2
-27,novel in verse,2
-28,indigenous,2
-29,horses,2
-30,arthurian,2
-31,sexuality,2
-32,fairies,2
-33,spain,2
-34,police romance,2
-35,christian historical fiction,2
-36,21st century,1
-37,theatre,1
-38,love inspired,1
-39,unrequited love,1
-40,ya horror,1
-41,rus,1
-42,hispanic,1
-43,dark romantasy,1
-44,nature,1
-45,tarot,1
-46,love story,1
-47,technology,1
-48,comics manga,1
-49,summer romance,1
-50,touch her and die,1
-51,cinderella,1
-52,childhood friends to lovers,1
-53,social justice,1
-54,greece,1
-55,relationships,1
-56,artificial intelligence,1
-57,folklore,1
-58,slice of life,1
-59,bande dessinée,1
-60,apocalyptic,1
-61,ya romantasy,1
-62,horror thriller,1
-63,morocco,1
-64,world war i,1
-65,graphic novels manga,1
-66,fake marriage,1
-67,family saga,1
-68,southern gothic,1
-69,slow burn romance,1
-70,amish fiction,1
-71,amish,1
-72,figure skating,1
-73,language,1
-74,chosen one,1
-75,middle east,1
-76,fantasy of manners,1
-77,cozy romance,1
-78,bangladesh,1
-79,classics,1
-80,christmas romance,1
+18,booktok,2
+19,spanish literature,2
+20,summer romance,2
+21,gothic horror,2
+22,dual timeline,2
+23,novel in verse,2
+24,fairies,2
+25,sisters,1
+26,unrequited love,1
+27,ya horror,1
+28,rus,1
+29,hispanic,1
+30,dark romantasy,1
+31,nature,1
+32,tarot,1
+33,love story,1
+34,technology,1
+35,comics manga,1
+36,shojo,1
+37,fan fiction,1
+38,cinderella,1
+39,childhood friends to lovers,1
+40,social justice,1
+41,greece,1
+42,relationships,1
+43,christian fantasy,1
+44,judaism,1
+45,sexuality,1
+46,bande dessinée,1
+47,apocalyptic,1
+48,ya romantasy,1
+49,arthurian,1
+50,spain,1
+51,police romance,1
+52,horses,1
+53,morocco,1
+54,world war i,1
+55,christian historical fiction,1
+56,graphic novels manga,1
+57,fake marriage,1
+58,slow burn romance,1
+59,amish fiction,1
+60,amish,1
+61,figure skating,1
+62,language,1
+63,chosen one,1
+64,middle east,1
+65,kidnapping,1
+66,classics,1
+67,christmas romance,1
+68,family saga,1
+69,speculative fiction,1
