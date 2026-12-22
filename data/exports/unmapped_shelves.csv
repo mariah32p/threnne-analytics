@@ -1,71 +1,52 @@
 rank,raw_shelf,book_count
-1,autumn,30
-2,dark fantasy,29
-3,adult romance,18
-4,academia,16
-5,manga,11
-6,manhwa,8
-7,dystopian romance,4
-8,webcomic,4
-9,italy,4
-10,yearning,4
-11,booktok,3
-12,indian literature,3
-13,stalker,3
-14,historical mystery,3
-15,graphic novels comics,3
-16,dark romantasy,2
-17,summer romance,2
-18,gothic horror,2
-19,dual timeline,2
-20,arthurian,2
-21,indigenous,2
-22,sexuality,2
-23,speculative fiction,2
-24,secret society,2
-25,kidnapping,2
-26,21st century,1
-27,theatre,1
-28,young adult science fiction,1
-29,shojo,1
-30,love inspired,1
-31,sisters,1
-32,unrequited love,1
-33,ya horror,1
-34,rus,1
-35,hispanic,1
-36,fan fiction,1
-37,cinderella,1
-38,childhood friends to lovers,1
+1,autumn,31
+2,dark fantasy,25
+3,adult romance,20
+4,academia,15
+5,booktok,3
+6,stalker,3
+7,indian literature,3
+8,manga,3
+9,yearning,3
+10,epic fantasy,3
+11,italy,3
+12,dark romantasy,2
+13,spanish literature,2
+14,speculative fiction,2
+15,manhwa,2
+16,webcomic,2
+17,spain,2
+18,christian suspense,2
+19,christian historical fiction,2
+20,family saga,2
+21,secret society,2
+22,kidnapping,2
+23,dystopian romance,1
+24,love story,1
+25,technology,1
+26,summer romance,1
+27,gothic horror,1
+28,childhood friends to lovers,1
+29,dual timeline,1
+30,social justice,1
+31,relationships,1
+32,artificial intelligence,1
+33,folklore,1
+34,judaism,1
+35,fairies,1
+36,arthurian,1
+37,police romance,1
+38,horror thriller,1
 39,horses,1
-40,artificial intelligence,1
-41,folklore,1
-42,slice of life,1
-43,christian historical fiction,1
-44,baseball romance,1
-45,judaism,1
-46,bande dessinée,1
-47,apocalyptic,1
-48,ya romantasy,1
-49,fairies,1
-50,epic fantasy,1
-51,spanish literature,1
-52,spain,1
-53,graphic novels manga,1
-54,slow burn romance,1
-55,amish fiction,1
-56,amish,1
-57,figure skating,1
-58,language,1
-59,chosen one,1
-60,middle east,1
-61,fantasy of manners,1
-62,police romance,1
-63,cozy romance,1
-64,bangladesh,1
-65,classics,1
-66,christmas romance,1
-67,christian suspense,1
-68,family saga,1
-69,psychological thriller,1
-70,secrets,1
+40,morocco,1
+41,world war i,1
+42,novel in verse,1
+43,historical mystery,1
+44,sexuality,1
+45,southern gothic,1
+46,slow burn romance,1
+47,middle east,1
+48,bangladesh,1
+49,indigenous,1
+50,classics,1
+51,secrets,1
