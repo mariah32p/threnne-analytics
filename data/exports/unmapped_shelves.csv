@@ -1,51 +1,40 @@
 rank,raw_shelf,book_count
-1,autumn,36
-2,dark fantasy,23
-3,adult romance,18
-4,academia,12
-5,italy,5
-6,indian literature,4
-7,manga,4
-8,kidnapping,3
-9,stalker,3
-10,dystopian romance,3
-11,manhwa,3
-12,webcomic,3
-13,epic fantasy,3
-14,secret society,3
-15,booktok,2
-16,graphic novels comics,2
-17,historical mystery,2
-18,horses,2
-19,yearning,2
-20,sexuality,2
-21,fairies,2
-22,spain,2
-23,police romance,2
-24,christian suspense,2
-25,christian historical fiction,2
-26,speculative fiction,1
-27,young adult science fiction,1
-28,sisters,1
-29,cinderella,1
-30,childhood friends to lovers,1
-31,artificial intelligence,1
-32,folklore,1
-33,slice of life,1
-34,apocalyptic,1
-35,ya romantasy,1
-36,arthurian,1
-37,spanish literature,1
-38,horror thriller,1
-39,morocco,1
-40,world war i,1
-41,novel in verse,1
-42,family saga,1
-43,southern gothic,1
-44,chosen one,1
-45,fantasy of manners,1
-46,cozy romance,1
-47,bangladesh,1
-48,dual timeline,1
-49,dark romantasy,1
-50,secrets,1
+1,autumn,27
+2,dark fantasy,21
+3,academia,10
+4,adult romance,8
+5,manga,6
+6,manhwa,4
+7,epic fantasy,4
+8,italy,3
+9,yearning,3
+10,webcomic,3
+11,booktok,2
+12,graphic novels comics,2
+13,stalker,2
+14,family saga,2
+15,21st century,1
+16,theatre,1
+17,young adult science fiction,1
+18,shojo,1
+19,love inspired,1
+20,sisters,1
+21,fan fiction,1
+22,gothic horror,1
+23,cinderella,1
+24,indian literature,1
+25,childhood friends to lovers,1
+26,folklore,1
+27,slice of life,1
+28,ya romantasy,1
+29,arthurian,1
+30,graphic novels manga,1
+31,fake marriage,1
+32,fairies,1
+33,historical mystery,1
+34,sexuality,1
+35,christian historical fiction,1
+36,southern gothic,1
+37,secret society,1
+38,dystopian romance,1
+39,fantasy of manners,1
