@@ -1,69 +1,78 @@
 rank,raw_shelf,book_count
-1,autumn,28
-2,dark fantasy,24
-3,adult romance,22
-4,academia,16
-5,manga,9
-6,manhwa,6
-7,graphic novels comics,5
-8,webcomic,4
-9,epic fantasy,4
-10,dystopian romance,3
-11,booktok,3
-12,christian suspense,3
-13,stalker,3
-14,italy,3
-15,kidnapping,3
-16,yearning,3
-17,indian literature,3
-18,dark romantasy,2
-19,spanish literature,2
-20,historical mystery,2
-21,speculative fiction,2
-22,dual timeline,2
-23,horses,2
-24,arthurian,2
-25,spain,2
-26,secret society,2
-27,unrequited love,1
-28,ya horror,1
-29,rus,1
-30,hispanic,1
-31,nature,1
-32,tarot,1
-33,technology,1
-34,comics manga,1
-35,shojo,1
-36,summer romance,1
-37,touch her and die,1
-38,young adult science fiction,1
-39,sisters,1
-40,fan fiction,1
-41,cinderella,1
-42,artificial intelligence,1
-43,folklore,1
-44,slice of life,1
-45,judaism,1
-46,sexuality,1
-47,bande dessinée,1
-48,apocalyptic,1
-49,ya romantasy,1
-50,police romance,1
-51,horror thriller,1
-52,morocco,1
-53,world war i,1
-54,novel in verse,1
-55,christian historical fiction,1
-56,graphic novels manga,1
-57,slow burn romance,1
-58,amish fiction,1
-59,amish,1
-60,figure skating,1
-61,language,1
-62,finnish literature,1
-63,chosen one,1
-64,middle east,1
-65,bangladesh,1
-66,indigenous,1
-67,classics,1
-68,secrets,1
+1,autumn,55
+2,dark fantasy,36
+3,adult romance,29
+4,academia,24
+5,manga,12
+6,italy,8
+7,manhwa,7
+8,graphic novels comics,5
+9,epic fantasy,5
+10,christian historical fiction,4
+11,booktok,4
+12,webcomic,4
+13,historical mystery,4
+14,secret society,4
+15,indian literature,4
+16,stalker,4
+17,yearning,4
+18,dark romantasy,3
+19,dual timeline,3
+20,kidnapping,3
+21,indigenous,3
+22,dystopian romance,3
+23,arthurian,3
+24,christian suspense,3
+25,young adult science fiction,2
+26,hispanic,2
+27,summer romance,2
+28,speculative fiction,2
+29,horror thriller,2
+30,novel in verse,2
+31,horses,2
+32,sexuality,2
+33,spain,2
+34,police romance,2
+35,family saga,2
+36,21st century,1
+37,theatre,1
+38,shojo,1
+39,unrequited love,1
+40,ya horror,1
+41,rus,1
+42,nature,1
+43,tarot,1
+44,touch her and die,1
+45,sisters,1
+46,fan fiction,1
+47,cinderella,1
+48,childhood friends to lovers,1
+49,social justice,1
+50,greece,1
+51,relationships,1
+52,folklore,1
+53,slice of life,1
+54,baseball romance,1
+55,christian fantasy,1
+56,judaism,1
+57,bande dessinée,1
+58,apocalyptic,1
+59,ya romantasy,1
+60,spanish literature,1
+61,morocco,1
+62,world war i,1
+63,graphic novels manga,1
+64,fake marriage,1
+65,fairies,1
+66,southern gothic,1
+67,slow burn romance,1
+68,amish fiction,1
+69,amish,1
+70,figure skating,1
+71,language,1
+72,finnish literature,1
+73,middle east,1
+74,bangladesh,1
+75,classics,1
+76,christmas romance,1
+77,secrets,1
